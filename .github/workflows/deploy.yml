@@ -28,7 +28,7 @@ jobs:
       - name: Build site
         env:
           PUBLIC_URL: /hwb-student-login
-          REACT_APP_API_URL: ${{ vars.REACT_APP_API_URL || 'https://hwb-production-745b808b.up.railway.app' }}
+          REACT_APP_API_URL: ${{ vars.REACT_APP_API_URL || 'https://hits-assistant-api.onrender.com' }}
         run: npm run build
       - name: Configure Pages
         uses: actions/configure-pages@v5
