@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import "./SuccessPage.css";
 
-const API_URL = process.env.REACT_APP_API_URL || "https://hits-assistant-api.onrender.com";
+const API_URL = process.env.REACT_APP_API_URL || "https://hwb-production-75a780dc.up.railway.app";
 
 function SuccessPage() {
   const [student, setStudent] = useState(null);
